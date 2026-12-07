@@ -53,3 +53,6 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+// Load the lumber-delivery pop-up announcement (see lumber-popup.js).
+(function () { var s = document.createElement('script'); s.src = '/lumber-popup.js'; s.defer = true; document.head.appendChild(s); })();
