@@ -3,7 +3,7 @@
 (function () {
   var KEY = 'dado-lumber-wi-2026-12-dismissed';
   try { if (localStorage.getItem(KEY)) return; } catch (e) {}
-  if (/^\/commission(\.html)?\/?$/.test(location.pathname)) return;
+  var onCommission = false;
 
   var css = '' +
     '.lumber-pop{position:fixed;right:24px;bottom:24px;z-index:60;max-width:360px;width:calc(100% - 32px);' +
@@ -28,6 +28,7 @@
     'html.menu-open .lumber-pop{display:none}';
 
   function show() {
+    onCommission = /^\/commission(\.html)?\/?$/.test(location.pathname) && !!document.getElementById('commission-form');
     var style = document.createElement('style');
     style.textContent = css;
     document.head.appendChild(style);
@@ -43,7 +44,7 @@
       '<p class="lumber-pop__body">A new delivery of cherry, white oak, and walnut from Wisconsin is in the shop, ready for your next piece.</p>' +
       '<ul class="lumber-pop__woods" aria-label="Woods in this delivery"><li>Cherry</li><li>White oak</li><li>Walnut</li></ul>' +
       '<div class="lumber-pop__actions">' +
-        '<a class="lumber-pop__cta" href="/commission">Start a commission</a>' +
+        (onCommission ? '<a class="lumber-pop__cta" href="#commission-form">Start your request</a>' : '<a class="lumber-pop__cta" href="/commission">Start a commission</a>') +
         '<button type="button" class="lumber-pop__later">Maybe later</button>' +
       '</div>';
     document.body.appendChild(box);
@@ -58,7 +59,7 @@
     function onKey(e) { if (e.key === 'Escape') dismiss(); }
     box.querySelector('.lumber-pop__x').addEventListener('click', dismiss);
     box.querySelector('.lumber-pop__later').addEventListener('click', dismiss);
-    box.querySelector('.lumber-pop__cta').addEventListener('click', function () { try { localStorage.setItem(KEY, '1'); } catch (e) {} });
+    box.querySelector('.lumber-pop__cta').addEventListener('click', function () { if (onCommission) { dismiss(); } else { try { localStorage.setItem(KEY, '1'); } catch (e) {} } });
     document.addEventListener('keydown', onKey);
   }
 
