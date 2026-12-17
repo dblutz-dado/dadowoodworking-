@@ -621,6 +621,7 @@ footer .foot-logo { width: 36px; height: 36px; border-radius: 3px; display: bloc
         }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
           .then(function (res) {
             if (!res.ok || res.j.success !== true) throw new Error(res.j.message || 'Send failed');
+            if (typeof gtag === 'function') gtag('event', 'conversion', { send_to: 'AW-18621239185/lSGICIXIuc4dEJGfpq9F' });
             msg.classList.add('success');
             msg.textContent = "Thanks — your note is on the way to Doug. I'll be in touch soon.";
             form.reset();
