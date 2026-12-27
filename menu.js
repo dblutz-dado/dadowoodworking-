@@ -55,4 +55,4 @@
 })();
 
 // Load the lumber-delivery pop-up announcement (see lumber-popup.js).
-(function () { var s = document.createElement('script'); s.src = '/lumber-popup.js'; s.defer = true; document.head.appendChild(s); })();
+(function () { if (window.dadoOfferActive) return; var s = document.createElement('script'); s.src = '/lumber-popup.js'; s.defer = true; document.head.appendChild(s); })();
