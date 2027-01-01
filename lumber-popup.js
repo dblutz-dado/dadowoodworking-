@@ -1,6 +1,8 @@
 // Pop-up announcement: new Wisconsin lumber delivery (cherry, white oak, walnut).
-// To retire it later, delete this file and the loader line at the end of menu.js.
+// Turns itself off after January 31, 2027 (Mountain Time).
+// To retire it, delete this file and the loader line at the end of menu.js.
 (function () {
+  if (Date.now() >= Date.parse('2027-02-01T00:00:00-07:00')) return;
   var KEY = 'dado-lumber-wi-2026-12-dismissed';
   try { if (localStorage.getItem(KEY)) return; } catch (e) {}
   var onCommission = false;
