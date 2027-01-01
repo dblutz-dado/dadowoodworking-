@@ -56,3 +56,6 @@
 
 // Load the lumber-delivery pop-up announcement (see lumber-popup.js).
 (function () { if (window.dadoOfferActive) return; var s = document.createElement('script'); s.src = '/lumber-popup.js'; s.defer = true; document.head.appendChild(s); })();
+
+// Give email links a choice of email app, Gmail, copy, or message form (see email-links.js).
+(function () { var s = document.createElement('script'); s.src = '/email-links.js'; s.defer = true; document.head.appendChild(s); })();
