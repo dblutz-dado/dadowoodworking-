@@ -336,6 +336,18 @@
   .services-local .svc p { font-size: 15.5px; line-height: 1.6; color: rgba(26,20,16,0.75); margin-bottom: 14px; }
   .services-local .svc a { color: var(--walnut); border-bottom: 1px solid currentColor; text-decoration: none; font-size: 14.5px; }
   @media (max-width: 900px) { .services-local .svc-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 600px) {
+    #furniture-repair { padding-bottom: 56px; }
+    #furniture-repair .intro { margin-bottom: 24px; }
+    #furniture-repair .svc-grid { gap: 16px; }
+    #furniture-repair .svc { padding-top: 16px; }
+    #furniture-repair .svc h3 { font-size: 20px; margin-bottom: 4px; }
+    #furniture-repair .svc p { margin-bottom: 0; }
+    #furniture-repair #repair-offer, #furniture-repair .cta-row { margin-top: 24px !important; }
+    #furniture-repair #repair-offer { font-size: 15.5px; }
+    #furniture-repair .cta-row { gap: 10px !important; }
+    #furniture-repair .cta-row .btn { flex: 1 1 100%; justify-content: center; text-align: center; }
+  }
 </style>
   <link rel="icon" type="image/png" href="brand/favicon.png" />
 <!-- SEO:START -->
@@ -484,13 +496,13 @@ footer .foot-logo { width: 36px; height: 36px; border-radius: 3px; display: bloc
   <!-- FURNITURE REPAIR -->
   <section class="services-local" id="furniture-repair" style="padding-top:0;scroll-margin-top:110px;">
     <h2>Furniture repair <em>for El Paso homes</em></h2>
-    <p class="intro">I repair chairs, tables, and older pieces for El Paso homes. I can pick up your furniture, fix it in my Chamberino workshop, and bring it back when it's done. Every repair carries a one-year guarantee on all labor.</p>
+    <p class="intro">I can pick up your furniture, fix it in my Chamberino workshop, and bring it back. All labor is guaranteed for one year.</p>
     <div class="svc-grid">
-      <div class="svc"><h3>Loose and wobbly chairs</h3><p>I take the loose joints apart, clean them, then reglue and reinforce them so the chair is solid again.</p></div>
-      <div class="svc"><h3>Tables and moving damage</h3><p>Wobbly legs, loose joints, broken parts, and damage from moving day, repaired and color matched to the original finish.</p></div>
-      <div class="svc"><h3>Vintage and family pieces</h3><p>Older furniture worth keeping, repaired with care so you can go on using it. Not sure it can be saved? Call and describe it.</p></div>
+      <div class="svc"><h3>Loose and wobbly chairs</h3><p>Joints taken apart, cleaned, reglued, and reinforced.</p></div>
+      <div class="svc"><h3>Tables and moving damage</h3><p>Wobbly legs and broken parts fixed, with color matched to the original finish.</p></div>
+      <div class="svc"><h3>Vintage and family pieces</h3><p>Not sure it can be saved? Call and describe it.</p></div>
     </div>
-    <p id="repair-offer" class="intro" hidden style="margin:36px 0 0;max-width:68ch;border-left:3px solid var(--amber);padding-left:18px;"><strong>15% off furniture repair this January.</strong> Book by January 31, 2027. Not valid on new commissions, picture framing, or work already booked.</p>
+    <p id="repair-offer" class="intro" hidden style="margin:36px 0 0;max-width:68ch;border-left:3px solid var(--amber);padding-left:18px;"><strong>15% off furniture repair this January.</strong> Book by January 31, 2027. Not valid on new commissions, framing, or work already booked.</p>
     <div class="cta-row" style="margin-top:36px;display:flex;flex-wrap:wrap;gap:14px;">
       <a href="tel:+15756407463" class="btn btn-primary">Call about a repair</a>
       <a href="/restoration" class="btn btn-ghost">How a repair works</a>
